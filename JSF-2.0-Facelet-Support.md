@@ -22,8 +22,14 @@ To workaround this, the are the five steps to execute for JSF 2.0.
                 version="2.0">
       <namespace>http://granule.com/granule</namespace>
       <tag>
+        <description>
+            This tag wraps JS/CSS child elements and indicates to Granule that the code should be minified.
+        </description>
         <tag-name>compress</tag-name>
           <component>
+            <description>
+                This is a marker tag that is used to mark the beginning and end of the JS/CSS to be minified.
+            </description>
             <component-type>com.granule.jsf.component.CompressComponent</component-type>
           </component>
       </tag>
