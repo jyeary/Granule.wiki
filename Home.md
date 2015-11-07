@@ -1,1 +1,1 @@
-Welcome to the Granule wiki!
+[[JSF 2.0 Facelet Support]]
